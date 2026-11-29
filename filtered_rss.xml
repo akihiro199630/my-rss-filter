@@ -6,29 +6,7 @@
     <description>netkeiba.comは国内最大級の競馬情報サイトです。JRA全レースの出馬表やオッズ・予想、ニュース、コラム、競走馬50万頭以上収録の競馬データベース、地方競馬、POG、予想大会、コミュニティなどがご利用いただけます。</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 29 Nov 2026 11:16:38 +0000</lastBuildDate>
-    <item>
-      <title>【オータムリーフS結果】ルークススペイが人気に応えてオープン初勝利</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=350343</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1100991" /&gt;&lt;br /&gt;　29日、京都競馬場で行われたオータムリーフステークス(3歳上・オープン・ダ1400m)は、6番手追走から抜け出した川田将雅騎手騎乗の1番人気ルークススペイ(牡4、美浦・伊藤圭三厩舎)が、ゴール前で迫ってきた6番人気シゲルショウグン(牡6、栗東・大橋勇樹厩舎)にアタマ差をつけ優勝した。勝ちタイムは1分23秒2(良)。
-
-　さらに1.3/4馬身差の3着に2番人気ニシキギミッチー(牡6、美浦・鈴木伸尋厩舎)が入った。なお、3番人気ノ...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=350343</guid>
-      <pubDate>Sun, 29 Nov 2026 07:38:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【ウェルカムSレース後コメント】ゴーラッキー C.ルメール騎手ら</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=350454</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.www/style/netkeiba.ja/image/netkeiba.png" /&gt;&lt;br /&gt;　東京11Rのウェルカムステークス(3歳以上3勝クラス・芝2000m)は1番人気ゴーラッキー(C.ルメール騎手)が勝利した。勝ちタイムは1分57秒8(良)。3馬身半差の2着に7番人気ログラール、さらに3馬身差の3着に10番人気スピンザブラッドが入った。
-
-　ゴーラッキーは美浦・黒岩陽一厩舎の3歳牡馬で、父キタサンブラック、母ジェットセッティング(母の父Fast Company)。通算成績は6戦4勝。
-
-レース後のコメント
-
-1着 ゴーラッキー...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=350454</guid>
-      <pubDate>Sun, 29 Nov 2026 07:57:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Sun, 29 Nov 2026 19:45:06 +0000</lastBuildDate>
     <item>
       <title>【水沢・寒菊賞結果】リケアサンバが直線の一騎打ちを制し重賞3勝目</title>
       <link>https://news.netkeiba.com/?pid=news_view&amp;no=350461</link>
@@ -119,6 +97,19 @@
 　さらに1.2秒差の3着に4番人気ヤ...</description>
       <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=350479</guid>
       <pubDate>Sun, 29 Nov 2026 10:52:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【ジャパンCレース後コメント】オンブズマン W.ビュイック騎手ら</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=350485</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1101280" /&gt;&lt;br /&gt;　東京12Rの第46回ジャパンカップ(3歳以上GI・芝2400m)は1番人気オンブズマン(W．ビュイック騎手)が勝利した。勝ちタイムは2分22秒7(良)。1馬身半差の2着に2番人気カランダガン、さらに半馬身差の3着に3番人気ダノンデサイルが入った。
+
+　オンブズマンは英国・J＆Tゴスデン厩舎の5歳牡馬で、父Night of Thunder、母Syndicate(母の父Dansili)。通算成績は15戦11勝。
+
+レース後のコメント
+
+1着 オンブズマン(W.ビュイック...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=350485</guid>
+      <pubDate>Sun, 29 Nov 2026 12:45:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
