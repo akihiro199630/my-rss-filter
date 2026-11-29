@@ -6,7 +6,7 @@
     <description>netkeiba.comは国内最大級の競馬情報サイトです。JRA全レースの出馬表やオッズ・予想、ニュース、コラム、競走馬50万頭以上収録の競馬データベース、地方競馬、POG、予想大会、コミュニティなどがご利用いただけます。</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 28 Nov 2026 21:57:41 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 02:50:22 +0000</lastBuildDate>
     <item>
       <title>【今日の注目ポイント】超豪華メンバー集結のジャパンC</title>
       <link>https://news.netkeiba.com/?pid=news_view&amp;no=350288</link>
@@ -30,6 +30,40 @@
       <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1099589" /&gt;&lt;br /&gt;　1981年に創設された国際招待競走。06年以降は日本調教馬の連勝が続いていたが、昨年は仏国のカランダガンが、天皇賞(秋)を制したマスカレードボールをレコードタイムのおまけつきで退けた。東京競馬場芝2400mコースはスタンド前からの発走で高低差2.7m、1周2120.8m(Cコース使用時)の馬場を1周と少々。525.9mの直線を使って2400mにおけるスピードと、そのスピードを持続させる持久力が問われる舞台だ。過去10年間はすべて東京...</description>
       <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=350149</guid>
       <pubDate>Sat, 28 Nov 2026 21:35:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【ジャパンC予想】鉄板パターンは今年も継続する？ 過去データで探るGIジャパンC</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=350184</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1099757" /&gt;&lt;br /&gt;　今週の開催は「東京・京都」の2場。共に今年のラスト開催となる。
+
+　重賞は全部で3つ。なかでも注目となるのは、やはり秋のGIシリーズのクライマックスといえるジャパンカップ(東京・芝2400m)だろう。
+
+　過去10年データを使って馬券のヒントを見つけるこのコーナー。今年も豪華メンバーとなったジャパンCの狙いどころを探していこう。(24年ジャパンCは2着2頭同着です)
+
+1.やっぱりジャパンCは堅い？
+
+　いつものよ...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=350184</guid>
+      <pubDate>Sat, 28 Nov 2026 22:35:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【京都3R新馬戦結果】モズアスコット産駒オタヴァが持ったままで完勝</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=350337</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1100637" /&gt;&lt;br /&gt;　29日、京都競馬場3Rで行われた新馬戦(2歳・芝1200m・13頭)は、2番手追走から直線でほぼ持ったまま抜け出した西村淳也騎手騎乗の1番人気オタヴァ(牡2、栗東・角田晃一厩舎)が、逃げ粘った2番人気イロアセヌ(牝2、栗東・柴田卓厩舎)に1.1/4馬身差をつけ優勝した。勝ちタイムは1分09秒7(良)。
+
+　さらにクビ差の3着に10番人気ヴィシュヌ(牡2、栗東・高橋一哉厩舎)が入った。なお、3番人気ソヴァジーヌ(牝2、栗東・小椋研介厩舎...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=350337</guid>
+      <pubDate>Sun, 29 Nov 2026 01:54:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【東京5R新馬戦結果】オプレンシアが4馬身差でV ラッシー産駒のJRA初勝利</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=350338</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1100490" /&gt;&lt;br /&gt;　29日、東京競馬場5Rで行われた新馬戦(2歳・ダ1600m・11頭)は、逃げて後続を突き放したT.マーカンド騎手騎乗の2番人気オプレンシア(牝2、美浦・林徹厩舎)が、4番人気ニシノサキガケ(牡2、美浦・武市康男厩舎)に4馬身差をつけ優勝した。勝ちタイムは1分37秒8(良)。
+
+　さらにクビ差の3着に1番人気クラウドレススカイ(牡2、栗東・武英智厩舎)が入った。なお、3番人気タイセイルーセント(牡2、美浦・森一誠厩舎)は7着だった。
+...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=350338</guid>
+      <pubDate>Sun, 29 Nov 2026 02:40:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
