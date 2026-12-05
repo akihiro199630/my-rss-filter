@@ -6,192 +6,50 @@
     <description>netkeiba.comは国内最大級の競馬情報サイトです。JRA全レースの出馬表やオッズ・予想、ニュース、コラム、競走馬50万頭以上収録の競馬データベース、地方競馬、POG、予想大会、コミュニティなどがご利用いただけます。</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 17:35:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:24:57 +0000</lastBuildDate>
     <item>
-      <title>半兄はGI・2着4回のガイアフォース ツリートッパーがダートで初陣だ</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=350575</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1101597" /&gt;&lt;br /&gt;　GIで2着4回のガイアフォースの半弟となるツリートッパー(牡2、美浦・鹿戸雄一厩舎)が、土曜中山6Rの2歳新馬(ダ1800m)で初陣を迎える。
+      <title>【今日の注目ポイント】中山でステイヤーズSと阪神で鳴尾記念</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=350944</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1103083" /&gt;&lt;br /&gt;　12月5日(土)は中山・阪神・中京の3場開催。4日正午の馬場状態は、中山が芝ダート共に良、阪神が芝良・ダート重、中京が芝良・ダート稍重となっている。
 
-　ツリートッパーは父ドレフォン、母ナターレ、母の父クロフネの血統。母は川崎に所属し、11年の戸塚記念など重賞を5勝した。そして半兄のガイアフォースは芝ダート兼用の実力馬。24年のフェブラリーS、25年の安田記念とマイルCS、今年の安田記念とGIの2着が4回もある。母系を遡れば、01...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=350575</guid>
-      <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+■ステイヤーズSでホーエリートが連覇を狙う
+　中山11Rは芝3600mのステイヤーズS(GII)。ホーエリートは昨年のこのレースを制した長距離重賞の勝ち馬。2走前の天皇賞(春)は14着だったが、休み明けの前走・アルゼンチン共和国杯で2着に好走した。実績のある中山芝3600mで...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=350944</guid>
+      <pubDate>Fri, 04 Dec 2026 21:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>第383R　逃れられぬブロコレの宿命</title>
-      <link>https://news.netkeiba.com/?pid=column_view&amp;cid=60011</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/style/netkeiba.ja/image/writer/column_banner_CH102_m.jpg" /&gt;&lt;br /&gt;◎今週は第46回ジャパンカップから
-
-
-☆次走、第384Rは12/11(金)ゲートイン！</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=column_view&amp;cid=60011</guid>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+      <title>【鳴尾記念予想】歴史ある中距離別定重賞 スピードだけでは乗り切れない阪神1800m</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=350930</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1102964" /&gt;&lt;br /&gt;　今回で79回目という歴史があるレースだが、これまで開催時期や施行条件などは目まぐるしく変わっている中距離重賞。昨年から12月開催に戻り、距離も200m短縮された別定重量戦だ。舞台となる阪神競馬場芝1800mは、向正面2角付近からスタートし、外回りコースを使ったワンターンコース。スタートから4角入口まではほぼ平坦コースだが、そこからゴールまでの473.6mは、なだらかな下り勾配が続いたあと、最後に高低差1.8mの急坂が...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=350930</guid>
+      <pubDate>Fri, 04 Dec 2026 21:35:00 +0000</pubDate>
     </item>
     <item>
-      <title>【チャンピオンズC予想】好走パターンで調整 ダブルハートボンドが連覇に挑む</title>
-      <link>https://news.netkeiba.com/?pid=column_view&amp;cid=60004</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/style/netkeiba.ja/image/writer/column_banner_CH190_m.jpg" /&gt;&lt;br /&gt;　レース史上最強のメンバーと謳われたジャパンCは、今年の欧州年度代表馬に選ばれたオンブズマンが持ち前の豪脚を世界にアピールして完勝しました。週の半ばから“筋肉質で2400mはどうなのか？”と思っていましたが、レースが始まると道中はしっかりと折り合い、直線に向いて外へ出そうとしたところをタガノデュードに蓋をされて進路を内へ。しかし、これで闘争心に火が付いたのか、クロワデュノールとミニーホークの狭い間を割...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=column_view&amp;cid=60004</guid>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+      <title>【ステイヤーズS予想】平地最長の別定重賞 スタミナと操作性問われる中山3600m</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=350929</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1102961" /&gt;&lt;br /&gt;　その名の通り、平地競走における最長距離の別定重賞戦。舞台となる中山競馬場3600mコースはスタンド前から発走して、内回りコースを2周。コーナーを8回まわりながら、ゴール前の急坂を計3回。スタミナはもちろん、操作性やコーナリングの上手さなども求められる特殊なコースだ。ゆえに、いわゆるリピーターの多いレースとしても知られている。上がり最速馬は過去10年で[4-2-2-3]だが、小回りの競馬場だけに後方一気は決まりに...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=350929</guid>
+      <pubDate>Fri, 04 Dec 2026 21:35:00 +0000</pubDate>
     </item>
     <item>
-      <title>【鳴尾記念予想】マトの絞りにくいレース 3歳馬ゾロアストロに期待</title>
-      <link>https://news.netkeiba.com/?pid=column_view&amp;cid=60003</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/style/netkeiba.ja/image/writer/column_banner_A02_m.jpg" /&gt;&lt;br /&gt;少しずつ世代交代の波が押し寄せている
-　最近10年間で「1番人気馬」が5連対、「2番人気馬」も4連対しているが、連対馬20頭には3歳馬から8歳のベテランまで6世代の馬が入り混じっている。また、昨年から初夏ではなく12月の阪神1800mに久しぶりに戻った。マトの絞りにくいレースだ。
+      <title>ステイヤーズSは京都大賞典組が好成績 ステイゴールド系も活躍</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=350683</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1103091" /&gt;&lt;br /&gt;　土曜中山メインはステイヤーズステークス(3歳上・GII・芝3600m)。ここでは近10回の人気別、脚質別、枠順別、騎手別、血統別、ローテーション別の成績から、レース傾向を探りたい。
 
-　その昨年、ただ1頭の3歳馬センツブラッド(父ルーラーシップ。今年も出走)が、以前12月だった当時と同じような3歳の活躍馬として2着に好走...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=column_view&amp;cid=60003</guid>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+　最初に人気別だが、1番人気が【3-1-2-4】、2番人気が【2-3-1-4】で、ともに合格点といえる数字を残している。軸はどちらかから選びたい。一方、9番人気以下は2着と3着が1回ずつあるのみ。それだけに大波乱は期待しづらく、3連単でいえば10...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=350683</guid>
+      <pubDate>Fri, 04 Dec 2026 22:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>【チャンピオンズC予想】先行馬の好走が多いレース 一度も大崩れなしのミッキーファイトに期待</title>
-      <link>https://news.netkeiba.com/?pid=column_view&amp;cid=60002</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/style/netkeiba.ja/image/writer/column_banner_CH41_m.jpg" /&gt;&lt;br /&gt;展開次第で面白い存在も
-　今年のチャンピオンズC、大看板はやはりミッキーファイト。7走ぶりの中央だが、中央のダートも好走歴があるというか、そもそも一度も大崩れはしていない馬なので今回も重いシルシを打たざるをえない。位置を取るタイプなのも、先行馬の好走が多いチャンピオンズCには合う。もし逆らうなら、レースの傾向が今年だけは変わって差し競馬になるパターンで考えたほうがよい。
+      <title>【チャンピオンズC予想】年間回収率109％で大舞台でも強さを発揮！ 芋づる式回顧術で人気を博す予想家に丸乗り</title>
+      <link>https://news.netkeiba.com/?pid=column_view&amp;cid=59998</link>
+      <description>&lt;img alt="この予想家が熱い" src="https://cdnv2.netkeiba.com/img.news/style/netkeiba.ja/image/column/umai/261203atui1.jpg" /&gt;　みなさま、ご機嫌いかがでしょうか？ 毎週予想家を放浪し、丸乗りを続ける運営担当Mでございます。
 
-　ダブルハートボンドは昨...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=column_view&amp;cid=60002</guid>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【今週の格言】ダートは格式を重んじろ！</title>
-      <link>https://news.netkeiba.com/?pid=column_view&amp;cid=60001</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/style/netkeiba.ja/image/writer/column_banner_CH158_m.jpg" /&gt;&lt;br /&gt;　netkeibaをご覧の皆様、こんばんは。競馬予想家の安井涼太です。先週のジャパンCはヨーロッパ最強馬オンブズマンが勝利。また、2着には前年覇者カランダガンが入線し、海外馬のワンツー決着となりました。日本馬にとっては悔しい結果となりましたが、強い海外馬の参戦はレースとしては非常にエキサイティング。また来年も素晴らしいメンバーでジャパンCが行われるのを楽しみにしています。
+　早いもので、今年も残り1か月となりました。今年の競馬は外国馬が日本で活躍し、馬券ではAIによる締め切り直前の大量投票が話題になったりと、様々な出来事がありました。が、今年を振り返るにはまだ早すぎますね(笑)。
 
-　そんな今週の予想のヒントにな...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=column_view&amp;cid=60001</guid>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>今週の武豊騎手は11鞍 ペリエールで19年ぶりのチャンピオンズC制覇なるか</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=350846</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1103004" /&gt;&lt;br /&gt;　今週の武豊騎手は土曜が阪神で5鞍、日曜が中京で6鞍の計11鞍に騎乗する。
-
-　日曜中京11Rのチャンピオンズカップ(3歳上・GI・ダ1800m)ではペリエール(牡6、美浦・黒岩陽一厩舎)とコンビを組む。23年のユニコーンS、25年のエルムSの勝ち馬。そして今年も前々走のエルムSでルクソールカフェから0秒2差の2着に健闘したように、大きな衰えはない。確かに大舞台ではワンパンチ足りない印象があるものの、そこはテン乗りとなる武...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=350846</guid>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【有馬記念ファン投票】「1勝馬で有馬を！」「中山2500mは合う」ファン投票で出走目指す陣営が最後のアピール</title>
-      <link>https://news.netkeiba.com/?pid=column_view&amp;cid=60007</link>
-      <description>&lt;img alt="馬ラエティBOX" src="https://cdnv2.netkeiba.com/img.news/style/netkeiba.ja/image/column/varietybox/261204_1.jpg" style="width: 100%;" /&gt;▲3陣営のアツい思いに迫ります((c)netkeiba、撮影：下野雄規)
-12月6日にファン投票締め切りとなる有馬記念。日本中が盛り上がるグランプリレースとあって、出走を願う陣営は多くいます。
-
-投票締め切り日を前に“選挙戦最後のお願い”の演説をする3陣営を紹介。競馬ファンの清き一票が、3陣営の未来を左右するかも!? 有馬記念へのアツい思いをぜひ感じてください。
-
-(取材・構成：大恵陽子)
-アドマイヤテラ　第2回中間発表1...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=column_view&amp;cid=60007</guid>
-      <pubDate>Fri, 04 Dec 2026 09:01:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【鳴尾記念予想】戦歴から過剰人気の恐れあり!? 過去傾向からも評価を下げたい人気の一角とは</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=350866</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1102694" /&gt;&lt;br /&gt;　今週の土曜日は、阪神競馬場で鳴尾記念(GIII・芝1800m)が行われます。
-
-　鳴尾記念は昨年から阪神芝1800mに施行条件が変更されましたので、ここでは08年以降の12月の阪神芝1800mで開催された重賞(計10レース)を対象に傾向を探っていきます。
-
-　データ対象の10レースでは、父がロイヤルチャージャー系もしくはミスプロ系の馬が[9-7-8-97]と活躍しています。ロイヤルチャージャー系はサンデーサイレンス系が属する系統で、...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=350866</guid>
-      <pubDate>Fri, 04 Dec 2026 09:15:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【朝日杯FS想定馬・騎手】レッチュベルク、ブラッドバローズなど19頭</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=350928</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1103074" /&gt;&lt;br /&gt;　現時点では、レッチュベルク、ブラッドバローズ、ブルージェイなど、19頭が登録を予定している。
-
-　フルゲートは18頭。想定馬は以下の通り。
-
-※各馬とも出走予定の段階で、変更の可能性がございます。なお、netkeiba独自の想定で、確定情報ではありませんので、ご了承ください。
-
-イッペイ　浜中俊
-エイシンウルトラン　○○
-カレンハウ　松若風馬
-サトノハクマイ　戸崎圭太
-シェフザーデ　岩田望来
-ディープリメン...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=350928</guid>
-      <pubDate>Fri, 04 Dec 2026 09:20:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【中日新聞杯想定馬・騎手】キングスコール、エコロヴァルツなど21頭</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=350933</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1102975" /&gt;&lt;br /&gt;　12月12日(土)に中京競馬場で行われる中日新聞杯(3歳上・GIII・芝2000m)。
-
-　現時点では、キングスコール、エコロヴァルツ、ライヒスアドラーなど、21頭が登録を予定している。
-
-　フルゲートは18頭。想定馬は以下の通り。
-
-※各馬とも出走予定の段階で、変更の可能性がございます。なお、netkeiba独自の想定で、確定情報ではありませんので、ご了承ください。
-
-アスクセクシーモア　岩田康誠
-アラタマフェーヴル　菊...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=350933</guid>
-      <pubDate>Fri, 04 Dec 2026 09:40:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【カペラS想定馬・騎手】ドラゴンウェルズ、サンライズアムールなど21頭</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=350936</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1102990" /&gt;&lt;br /&gt;　12月13日(日)に中山競馬場で行われるカペラステークス(3歳上・GIII・ダ1200m)。
-
-　現時点では、ドラゴンウェルズ、サンライズアムール、ベストグリーンなど、21頭が登録を予定している。
-
-　フルゲートは16頭。想定馬は以下の通り。
-
-※各馬とも出走予定の段階で、変更の可能性がございます。なお、netkeiba独自の想定で、確定情報ではありませんので、ご了承ください。
-
-アスタールフナ　大野拓弥
-インビンシブルパ...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=350936</guid>
-      <pubDate>Fri, 04 Dec 2026 09:45:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【ステイヤーズS予想】器用さが求められる舞台で大型馬は苦戦!? 有力馬が該当した消去法データとは</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=350868</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1102700" /&gt;&lt;br /&gt;　今週の土曜日は、中山競馬場でステイヤーズステークス(GII・芝3600m)が行われます。
-
-　過去10年のステイヤーズSは、すべて中山芝3600mで開催されています。
-
-　中山芝3600mは内回りを2周するコースで、道中はコーナーを8回通過します。小回りで何度もコーナーを回る必要があるため、スタミナだけでなく、コーナーでスムーズに立ち回れる器用さも求められます。そのため、過去10年のステイヤーズSでは、大型馬が苦戦する...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=350868</guid>
-      <pubDate>Fri, 04 Dec 2026 09:45:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【チャンピオンズC予想】今週も続くノーザンダンサー系の猛攻</title>
-      <link>https://news.netkeiba.com/?pid=column_view&amp;cid=60010</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/style/netkeiba.ja/image/writer/column_banner_AJ01_m.jpg" /&gt;&lt;br /&gt;今週末はチャンピオンズC！
-血統ビームを駆使した亀谷敬正の予想を重賞限定で公開！
-鋭い着眼点に基づく見解は誰が読んでもタメになります。
-以下よりぜひご覧ください。
-亀谷敬正の予想を見る
-米国型ノーザンダンサー系に注目
-「海外で生産されたノーザンダンサー系」の猛攻が止まりません。
-
-　先週のジャパンCも1、2着馬は「父か母父が外国で生産されたノーザンダンサー系」。
-
-　先々週のマイルCSも「父か母父が...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=column_view&amp;cid=60010</guid>
-      <pubDate>Fri, 04 Dec 2026 10:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>キタサンブラック×米G1勝ち馬の良血 ディノフェリスがルメール騎手で初陣だ</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=350576</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1102781" /&gt;&lt;br /&gt;　キタサンブラックの良血として話題を集めるディノフェリス(牡2、美浦・田中博康厩舎)が、土曜中山5Rの2歳新馬(芝2000m)でデビュー勝ちを目指す。
-
-　ディノフェリスは父キタサンブラック、母シーズアタイガー、母の父Tale of the Catの血統。母は13年のデルマーデビュータントSの覇者。半兄のダノンザタイガーは22年の東京スポーツ杯2歳Sの2着馬となる。馬主は(有)キャロットファーム。生産者は北海道安平町のノーザンファ...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=350576</guid>
-      <pubDate>Fri, 04 Dec 2026 10:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【チャンピオンズC予想】人気勢・人気薄、注目の馬はどれだ？ GIチャンピオンズC「調子偏差値」速報</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=350937</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1102993" /&gt;&lt;br /&gt;　暦は12月に突入して、競馬も一気に年末モードへ。
-
-　今週は「中山・阪神・中京」の3場開催。重賞は3レースあって、土曜日にステイヤーズS(GII・中山・芝3600m)と、鳴尾記念(GIII・阪神・芝1800m)。そして日曜日には、初冬のダート頂上決戦・チャンピオンズC(GI・中京・ダート1800m)が行われます。
-
-　当然注目となるのは、冬のダート王決定戦GIチャンピオンズC。今年もダート重賞戦線で活躍した馬たちが集合。現在の勢力...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=350937</guid>
-      <pubDate>Fri, 04 Dec 2026 11:00:00 +0000</pubDate>
+　中央競馬は今週を含め、まだ4週も開催が残っています！ ここまで馬券成績が好調だった方はさら...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=column_view&amp;cid=59998</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
