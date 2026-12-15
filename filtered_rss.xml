@@ -6,170 +6,72 @@
     <description>netkeiba.comは国内最大級の競馬情報サイトです。JRA全レースの出馬表やオッズ・予想、ニュース、コラム、競走馬50万頭以上収録の競馬データベース、地方競馬、POG、予想大会、コミュニティなどがご利用いただけます。</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 14 Dec 2026 15:04:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:20:42 +0000</lastBuildDate>
     <item>
-      <title>【朝日杯FS想定騎手】ブラッドバローズは松山弘平騎手、ブルージェイはC.ルメール騎手</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=352062</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1107850" /&gt;&lt;br /&gt;　12月20日に阪神競馬場で行われる、第78回朝日杯フューチュリティステークス(2歳・牡牝・GI・芝1600m)の登録馬・想定騎手は以下の通り。
+      <title>【朝日杯FS予想】末脚重視のトラックバイアス</title>
+      <link>https://news.netkeiba.com/?pid=column_view&amp;cid=60066</link>
+      <description>&lt;img alt="馬場虎太郎" src="https://cdnv2.netkeiba.com/img.news/style/netkeiba.ja/image/column/baba/261215baba1.jpg" style="width: 100%;" /&gt;▲昨年はカヴァレリッツォが優勝
+馬場虎太郎が勝負レース予想をウマい馬券にて公開！殿堂入り予想家として朝日杯フューチュリティステークスで渾身の印を打つ！こちらからご覧いただけます
+　先週の阪神芝は軽めの馬場コンディション。
 
-　デイリー杯2歳Sまで無傷の3連勝を飾ったブラッドバローズ(牡2、栗東・杉山晴紀厩舎)は松山弘平騎手、デビュー3連勝で京王杯2歳Sを制したブルージェイ(牡2、美浦・加藤征弘厩舎)はC.ルメール騎手。
+　外回り1600mは4レース行われ、連対した8頭のうち6頭が上がり3位以内。
 
-　※敬称略、○○は騎手未定もしくは回避予定
-　※情報は主に先週までの取材によるも...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=352062</guid>
-      <pubDate>Mon, 14 Dec 2026 03:25:00 +0000</pubDate>
+　阪神JFも勝ち馬が上がり3位。6番人気の2着馬が上がり1位。「差し有利」のトラックバイアス。
+
+　朝日杯FS...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=column_view&amp;cid=60066</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>【ターコイズS想定騎手】ジョイフルニュースはR.キング騎手、エリカエクスプレスは武豊騎手</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=352063</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1107845" /&gt;&lt;br /&gt;　12月19日に中山競馬場で行われる、第12回ターコイズステークス(3歳上・牝・GIII・芝1600m)の登録馬・想定騎手は以下の通り。
-
-　福島牝馬S2着、スワンS5着のジョイフルニュース(牝4、美浦・大竹正博厩舎)はR.キング騎手、秋華賞2着の実績があるエリカエクスプレス(牝4、栗東・杉山晴紀厩舎)は武豊騎手。
-
-　※敬称略、○○は騎手未定もしくは回避予定
-　※情報は主に先週までの取材によるもので、変更の可能性がございます。...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=352063</guid>
-      <pubDate>Mon, 14 Dec 2026 03:30:00 +0000</pubDate>
+      <title>【川崎・全日本2歳優駿】今年の2歳ダートの総決算は実力拮抗で超難解</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=352203</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1108154" /&gt;&lt;br /&gt;　第77回全日本2歳優駿(2歳・JpnI・ダート1600m)が12月16日、2歳馬14頭(JRA5頭、南関東馬2頭、北海道馬7頭)立てで川崎競馬場で行われる。2歳戦で唯一のJpnI戦で、過去の優勝馬にはBCクラシック・米国G1などを制して世界的名馬となったフォーエバーヤング、UAEダービーで3着と健闘したパイロマンサーなどワールドワイドな活躍を見せる名馬が名を連ねる。今年は力差のないメンバーがそろった。2歳ダート王決定戦を制し、来年のダ...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=352203</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>【先週のJRA抹消馬】JpnI・3勝のウィルソンテソーロ、中山GJ連覇のイロゴトシなど</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=352143</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1107925" /&gt;&lt;br /&gt;　12月7日から13日の期間では、今年のかしわ記念などJpnI・3勝を挙げ、チャンピオンズCで4年連続2着となったウィルソンテソーロ(牡7、美浦・高木登厩舎)、23年と24年に中山グランドジャンプを連覇したイロゴトシ(牡9、栗東・牧田和弥厩舎)、24年のクイーンSと今年の福島牝馬Sを制したコガネノソラ(牝5、美浦・菊沢隆徳厩舎)などがJRAの競走馬登録を抹消されている。
+      <title>【朝日杯FS】エフフォーリア産駒がGI初制覇へ イッペイが参戦だ</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=351683</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1105981" /&gt;&lt;br /&gt;　早くもビッグタイトル獲得となるか。新種牡馬のエフフォーリアが、朝日杯フューチュリティステークス(2歳牡牝・GI・芝1600m)のイッペイ(牡2、栗東・松永幹夫厩舎)で産駒GI初制覇を目指す。
 
-　収得賞金400万円以上の抹消馬一覧は下記の通り。
-
-■12...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=352143</guid>
-      <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+　エフフォーリアは父エピファネイア、母ケイティーズハート、母の父ハーツクライの血統。近親にはヒシアマゾンやアドマイヤムーンがいる血統。現役時代の21年には皐月賞、天皇賞(秋)、有馬記念を制し、JRA年度代表馬に選ばれている...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=351683</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>【阪神JF】ジーティーマイカが無傷の3連勝 半馬身差のシルバーウィルと来春の主役へ</title>
-      <link>https://news.netkeiba.com/?pid=column_view&amp;cid=60056</link>
-      <description>&lt;img alt="重賞レース回顧" src="https://cdnv2.netkeiba.com/img.news/style/netkeiba.ja/image/column/kashiwagi/261214kasiwagi.jpg" style="width: 100%;" /&gt;キャリア3戦目で明暗を分けた位置取りと末脚
-ジーティーマイカ(c)netkeiba
-　近年は出走レースを絞り、期待大の成長途上の若い2歳牝馬に活力ロスにつながるような日程を課さない手法が一般的。みんな将来に向けて大きな展望がある。
-
-　今年、1着のジーティーマイカ(父シスキン)も、2着シルバーウィル(父キタサンブラック)、3着プルヴィナル(父モーリス)も、そろって2戦2勝の無敗馬でこのGIが3戦目だった。
-
-　近年では珍...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=column_view&amp;cid=60056</guid>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+      <title>「完全に遊ばれたわ」ダンテバローズ敗戦の真相と、幻に終わったフォーエバーヤングとの対決</title>
+      <link>https://news.netkeiba.com/?pid=column_view&amp;cid=60065</link>
+      <description>&lt;img alt="太論" src="https://cdnv2.netkeiba.com/img.news/style/netkeiba.ja/image/column/komaki/261215_1.jpg" style="width: 100%;" /&gt;▲ダンテバローズとの園田金盃を回顧(写真はJBCクラシック時、ユーザー提供：Dヘリオスさん)
+先週は、園田の“有馬記念”園田金盃が行われ、小牧騎手＆ダンテバローズは僅差の2着という結果に。ゴール前に外から強襲されての敗戦だけに、悔しさもひとしおです。ダンテバローズといえば、先頭に立つとソラを使う馬。今回も思ったより早めに先頭に立ってしまい、小牧騎手いわく「完全に遊ばれた」とのこと。今回の『太論』では、園...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=column_view&amp;cid=60065</guid>
+      <pubDate>Tue, 15 Dec 2026 09:01:00 +0000</pubDate>
     </item>
     <item>
-      <title>シスキン産駒が土日重賞連勝！ ジーティーマイカが制した阪神JFを血統で振り返る</title>
-      <link>https://news.netkeiba.com/?pid=column_view&amp;cid=60057</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/style/netkeiba.ja/image/writer/column_banner_CH119_m.jpg" /&gt;&lt;br /&gt;■血統で振り返る阪神JF
-【Pick Up】ジーティーマイカ：1着
+      <title>【ターコイズS予想オッズ】ジョイフルニュースが予想1番人気</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=352186</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1108169" /&gt;&lt;br /&gt;　12月19日に中山競馬場で行われる、第12回ターコイズステークス(3歳上・牝・GIII・芝1600m)に24頭が登録。競馬ファンの予想などを元にnetkeibaが独自に開発したAIによる予想オッズは15日時点で以下のようになっている。
 
-　父シスキンは先週、ライヒスアドラーが中日新聞杯を、ジーティーマイカが阪神JFを勝ち、土日に重賞を連勝しました。
-
-　現役時代はアイルランドを拠点に走り、愛2000ギニー(G1・芝8ハロン)、フィーニクスS(愛G1・芝6ハロン)とふたつのG1を制覇。2歳戦は4戦全勝でした。そうした仕上がり早のスピードは産駒に伝わっており、2歳戦の重賞では過去10回走って[3-1-2...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=column_view&amp;cid=60057</guid>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+　福島牝馬S2着、スワンS5着のジョイフルニュース(牝4、美浦・大竹正博厩舎)が単勝3.8倍で1番人気に推されており、秋華賞2着の実績があるエリカエクスプレス(牝4、栗東・杉山晴紀厩舎)、中山の紫苑Sで重...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=352186</guid>
+      <pubDate>Tue, 15 Dec 2026 10:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>【阪神JF回顧】ややスローでも差しが届いた理由 ジーティーマイカの強さは着差以上</title>
-      <link>https://news.netkeiba.com/?pid=column_view&amp;cid=60055</link>
-      <description>&lt;img alt="とうけいば回顧" src="https://cdnv2.netkeiba.com/img.news/style/netkeiba.ja/image/column/toukeiba/20261214toukeiba.jpg" style="width: 100%;" /&gt;ジーティーマイカ(c)netkeiba
-　今週は阪神JFです！
+      <title>【朝日杯FS予想オッズ】ブラッドバローズが予想1番人気</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=352185</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1108166" /&gt;&lt;br /&gt;　12月20日に阪神競馬場で行われる、第78回朝日杯フューチュリティステークス(2歳・牡牝・GI・芝1600m)に19頭が登録。競馬ファンの予想などを元にnetkeibaが独自に開発したAIによる予想オッズは15日時点で以下のようになっている。
 
-2026年12月13日 阪神JF
-
-舞台：阪神 芝1,600m(外)
-勝ち時計：1:33.3
-レースラップ：12.4 - 10.9 - 11.8 - 12.3 - 12.1 - 11.5 - 10.9 - 11.4
-ペース：ややSペース(47.4秒〜45.9秒)
-風向き：影響なし
-脚質：やや前有利〜フラット
-馬場：やや内有利〜フラット
-
-【レースポイント】
-
-1.前後半47.4秒〜45.9秒とややスローペース
-2.コーナーでペースが緩み、外か...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=column_view&amp;cid=60055</guid>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+　デイリー杯2歳Sまで無傷の3連勝を飾ったブラッドバローズ(牡2、栗東・杉山晴紀厩舎)が単勝3.3倍で1番人気に推されており、無傷の2連勝で新潟2歳Sを制したレッチュベルク(牡2、美浦・久保田貴...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=352185</guid>
+      <pubDate>Tue, 15 Dec 2026 10:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>【朝日杯FS予想】ブラッドバローズほか有力馬の馬体をチェック！</title>
-      <link>https://news.netkeiba.com/?pid=column_view&amp;cid=60054</link>
-      <description>&lt;img alt="イッペイ" src="https://cdnv2.netkeiba.com/img.news/style/netkeiba.ja/image/column/HorseBody/261214Ippei.jpg" style="width: 100%;" /&gt;競馬専門紙「馬サブロー」が誇るパドックの達人・吉田順一トラックマンに朝日杯フューチュリティステークス出走予定馬の中から9頭の馬体診断を行っていただきました。
+      <title>【朝日杯FS】名牝カレンチャンの孫 カレンハウが2歳王者の座を狙う</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=351876</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1106728" /&gt;&lt;br /&gt;　名牝カレンチャンの孫となるカレンハウ(牡2、栗東・柴田卓厩舎)が、朝日杯フューチュリティステークス(2歳牡牝・GI・芝1600m)でGI初制覇を目指す。
 
-(デイリースポーツ 馬サブロー・吉田順一)
-
-イッペイ
-栗東・松永幹夫　牡2
-▲12月9日撮影(c)netkeiba
-　速い脚はないが、持続力のある脚が使えるタイプ。適度に上がりが掛かるのが理想で、2走前の様に主導権を握り緩急を作らない競馬がベストだ。クビは...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=column_view&amp;cid=60054</guid>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>芦毛のキタサンブラック産駒 エムズグレイが日曜阪神で初陣/関西馬メイクデビュー情報</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=352142</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1107889" /&gt;&lt;br /&gt;　2歳の12月デビューともなれば、3歳春シーズンの重賞、GIには間に合わないイメージもあるが、昨年は12月21日の中山芝1600mで新馬勝ちしたロデオドライブ(美浦・辻哲英厩舎)がNHKマイルCでGIを制している。
-
-　同じく2025年の12月28日中山芝2000mで新馬勝ちしたコンジェスタス(栗東・高野友和厩舎)は京都新聞杯を制して、日本ダービーにも出走した。まだ来年のクラシックを賑わせてくれるような逸材がまだまだいるかも知れな...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=352142</guid>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>半兄は重賞2勝のディープモンスター シスタリーララが土曜中山で初陣/関東馬メイクデビュー情報</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=352147</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1107934" /&gt;&lt;br /&gt;　2027年の開催も残り2週になった。師走の5回中山3週目は土日で計5鞍のメイクデビューが組まれている。各厩舎の血統馬がスタンバイしており、どの馬が勝ち上がるのか注目だ。
-
-【12月19日(土)　中山芝2000m】
-想定メンバーはこちら
-
-◆セントベルナール(牡、父キズナ、母ヴォーセル、美浦・木村哲也厩舎)
-
-　母は芝2400mの仏G2マルレ賞を勝っている。「見栄えのする体つきで、フットワークも大きい。まだ精神的に幼いとこ...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=352147</guid>
-      <pubDate>Mon, 14 Dec 2026 09:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【AI予想・朝日杯FS】能力の底を見せていないことが2歳王者への条件!? ポテンシャルの高さを感じる人工知能の本命候補とは</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=352139</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1107874" /&gt;&lt;br /&gt;　本記事ではnetkeibaオリジナルAIが推奨する本命候補3頭を特筆すべき過去の傾向とともにご紹介します。
-
-　今週の重賞競走は土曜日にターコイズS(GIII)、日曜日に朝日杯フューチュリティステークス(GI)が行われます。その中から阪神競馬場で行われる朝日杯FSを取り上げます。まずは過去の傾向から。
-
-　過去10年の朝日杯FSにおける前走着順別成績を見ていきます。過去10年の朝日杯FSで3着以内に入った30頭のうち、25頭が前...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=352139</guid>
-      <pubDate>Mon, 14 Dec 2026 10:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【朝日杯FS】今年ブレイクの斎藤新騎手 ロンドンガーズでGI初制覇なるか</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=351875</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1107808" /&gt;&lt;br /&gt;　デビュー8年目の斎藤新騎手が、朝日杯フューチュリティステークス(2歳牡牝・GI・芝1600m)のロンドンガーズ(牡2、栗東・前川恭子厩舎)でGI初制覇を目指す。
-
-　斎藤騎手は01年2月9日生まれ、茨城県出身の25歳。父は斎藤誠調教師。19年に栗東・安田隆行厩舎からデビューした。JRA通算4718戦307勝。20年のCBC賞をラブカンプーで逃げ切り、JRA重賞初制覇を果たしている。これまではルーキーイヤーの42勝が最多だったが、今年は...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=351875</guid>
-      <pubDate>Mon, 14 Dec 2026 10:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【坂井瑠星先輩を直撃(2)】「逃げもできたら今の倍は勝てる」──レモンポップ連覇の“減速しない”ペース理論と菜々騎手も驚異の体内時計</title>
-      <link>https://news.netkeiba.com/?pid=column_view&amp;cid=60058</link>
-      <description>&lt;img alt="soudanyaku" src="https://cdnv2.netkeiba.com/img.news/style/netkeiba.ja/image/column/soudanyaku/261214_1.jpg" style="width: 100%;" /&gt;▲河原田菜々騎手連載第4弾のゲストは坂井瑠星騎手！(c)netkeiba
-河原田菜々騎手が先輩ホースマンに騎乗の極意を学ぶ『先輩！ 学ばせてください』。坂井瑠星騎手を迎えての第2回は、ファン必見の実践的なレース理論をお届けします。
-
-坂井騎手から見た菜々騎手の“武器”とは？ さらに、同期・小林美駒騎手の逃げの強さや、レモンポップでのGI連覇を支えた「0.1秒を刻む体内時計」の秘密に迫ります。
-
-前回はこちら▼
-【坂井...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=column_view&amp;cid=60058</guid>
-      <pubDate>Mon, 14 Dec 2026 10:01:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【プレゼント】朝日杯FS予想キャンペーン ドウデュースのグッズを計7名様にプレゼント</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=351696</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1107910" /&gt;&lt;br /&gt;　いつもnetkeibaをご利用いただきありがとうございます。
-
-　netkeibaウマい馬券公式Xアカウント(@netkeiba_umai)では、ジャパンCから有馬記念までの5週連続プレゼントキャンペーンを実施中です。
-
-　第4弾の舞台は、12月20日(日)に行われる朝日杯FS。勝つのは1番人気か、それとも2番人気以下の馬か？ 的中した方の中から抽選で、ドウデュースのもちもちぬいぐるみクッションを4名様に、もぐもぐパーカーを3名様にプレゼン...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=351696</guid>
-      <pubDate>Mon, 14 Dec 2026 11:15:00 +0000</pubDate>
+カレンハウは父サングレーザー、母カレンモエ、母の父ロードカナロアの血統。父はディープインパクト産駒で、GII・3勝と活躍した。一方の母も20年の京阪杯、21年のオーシャンS、函館スプリントSと重賞で2着3回の実力馬。そして祖母のカレンチャンは11年のスプリンターズSと1...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=351876</guid>
+      <pubDate>Tue, 15 Dec 2026 10:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
