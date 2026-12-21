@@ -6,17 +6,106 @@
     <description>netkeiba.comは国内最大級の競馬情報サイトです。JRA全レースの出馬表やオッズ・予想、ニュース、コラム、競走馬50万頭以上収録の競馬データベース、地方競馬、POG、予想大会、コミュニティなどがご利用いただけます。</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Mon, 21 Dec 2026 01:44:06 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 08:10:43 +0000</lastBuildDate>
     <item>
-      <title>中央競馬最終週 有馬記念にホープフルS、中山大障害と阪神C/今週の競馬界の見どころ</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=352806</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1110628" /&gt;&lt;br /&gt;　2026年の中央競馬もいよいよ最終週を迎えた。中山・阪神の2場開催で、重賞は4鞍が組まれている。
+      <title>【有馬記念見どころ】目を引くのは歩様だけではない実力馬ゴリアット</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=352848</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1110859" /&gt;&lt;br /&gt;　ゴリアットの変幻自在なレースぶりに注目。出走を予定している主な有力馬は次の通り。
 
-　中でも目玉は、27日(日)に中山競馬場で行われる有馬記念(3歳上・GI・芝2500m)だ。天皇賞(秋)で1着、ジャパンCで3着のダノンデサイル(牡5、栗東・安田翔伍厩舎)、今年の皐月賞と日本ダービーを制した2冠馬ロブチェン、昨年のダービー馬クロワデュノール(牡4、栗東・斉藤崇史厩舎)などが出走を予定している。
+■12/27(日)　有馬記念(3歳上・GI・中山芝2500m)
 
-　26日(土)...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=352806</guid>
-      <pubDate>Sun, 20 Dec 2026 21:00:00 +0000</pubDate>
+　左のトモを高く大きく突き上げる歩様が特徴のゴリアット(セ6、仏・F.グラファール厩舎)。日本での競馬は今年と一昨年のジャパンCに参戦してともに6着と善戦している。また、今年も前々走でオイロバ賞を勝って3年連続でGIを勝利しておりまだまだ衰えはない。2年前にはその後、凱旋門...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=352848</guid>
+      <pubDate>Mon, 21 Dec 2026 02:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【ホープフルS見どころ】前走の鬱憤を晴らすショウナンガレオン</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=352849</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1110856" /&gt;&lt;br /&gt;　ショウナンガレオンの機動力に注目。出走を予定している主な有力馬は次の通り。
+
+■12/26(土)　ホープフルステークス(2歳・牡牝・GI・中山芝2000m)
+
+　函館でのデビュー戦はレコード勝ち、続く2戦目の札幌2歳Sでは後続に6馬身差とインパクトが大きかったショウナンガレオン(牡2、美浦・加藤士津八厩舎)。前走の東京スポーツ杯2歳Sではオンユアマークスの強襲に遭って2着惜敗だったが、小回りの函館、札幌から一転して瞬発...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=352849</guid>
+      <pubDate>Mon, 21 Dec 2026 02:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【阪神C見どころ】前走が着差以上の強さだったカヴァレリッツォ</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=352850</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1110853" /&gt;&lt;br /&gt;　実績ナンバー1のカヴァレリッツォの鋭い末脚に注目。出走を予定している主な有力馬は次の通り。
+
+■12/26(土)　阪神カップ(3歳上・GII・阪神芝1400m)
+
+　春のGI2戦では振るわなかったが、立て直して臨んだ前走のキャピタルSで復活したカヴァレリッツォ(牡3、栗東・吉岡辰弥厩舎)。鋭い末脚が武器なだけに距離短縮と阪神内回りコースが鍵になるが、昨年の朝日杯フューチュリティSを制しているように実力上位の存在。鞍上も...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=352850</guid>
+      <pubDate>Mon, 21 Dec 2026 02:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【有馬記念想定騎手】ダノンデサイルは戸崎圭太騎手、ロブチェンは松山弘平騎手</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=352844</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1110900" /&gt;&lt;br /&gt;　12月27日に中山競馬場で行われる、第71回有馬記念(3歳上・GI・芝2500m)の登録馬・想定騎手は以下の通り。
+
+　天皇賞(秋)を制しジャパンCで3着のダノンデサイル(牡5、栗東・安田翔伍厩舎)は戸崎圭太騎手、今春の皐月賞と日本ダービーを制したロブチェン(牡3、栗東・杉山晴紀厩舎)は松山弘平騎手。
+
+　※敬称略、○○は騎手未定もしくは回避予定
+　※情報は主に先週までの取材によるもので、変更の可能性がございます。
+
+ア...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=352844</guid>
+      <pubDate>Mon, 21 Dec 2026 04:10:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【阪神C想定騎手】ダイヤモンドノットは川田将雅騎手、カヴァレリッツォはT.マーカンド騎手</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=352845</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1110905" /&gt;&lt;br /&gt;　12月26日に阪神競馬場で行われる、第21回阪神カップ(3歳上・GII・芝1400m)の登録馬・想定騎手は以下の通り。
+
+　前走のスワンSを制したダイヤモンドノット(牡3、栗東・福永祐一厩舎)は川田将雅騎手、休み明けのキャピタルSを制したカヴァレリッツォ(牡3、栗東・吉岡辰弥厩舎)はT.マーカンド騎手。
+
+　※敬称略、○○は騎手未定もしくは回避予定
+　※情報は主に先週までの取材によるもので、変更の可能性がございます。
+
+ア...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=352845</guid>
+      <pubDate>Mon, 21 Dec 2026 04:15:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【ホープフルS想定騎手】ショウナンガレオンは鮫島克駿騎手、オンユアマークスは武豊騎手</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=352846</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1110910" /&gt;&lt;br /&gt;　12月26日に中山競馬場で行われる、第43回ホープフルステークス(2歳・牡牝・GI・芝2000m)の登録馬・想定騎手は以下の通り。
+
+　札幌2歳Sを制し東スポ杯2歳Sで2着のショウナンガレオン(牡2、美浦・加藤士津八厩舎)は鮫島克駿騎手、上がり32秒5で東スポ杯2歳Sを制したオンユアマークス(牡2、栗東・松永幹夫厩舎)は武豊騎手。
+
+　※敬称略、○○は騎手未定もしくは回避予定
+　※情報は主に先週までの取材によるもので、変更の可...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=352846</guid>
+      <pubDate>Mon, 21 Dec 2026 04:20:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【中山大障害想定騎手】エコロデュエルは草野太郎騎手、スマイルスルーは小牧加矢太騎手</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=352847</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1110915" /&gt;&lt;br /&gt;　12月26日に中山競馬場で行われる、第149回中山大障害(障害3歳上・JGI・芝4100m)の登録馬・想定騎手は以下の通り。
+
+　今春の中山グランドJを制したエコロデュエル(牡7、美浦・岩戸孝樹厩舎)は草野太郎騎手、前走の京都ジャンプSを逃げ切ったスマイルスルー(セ6、栗東・斉藤崇史厩舎)は小牧加矢太騎手。
+
+　※敬称略、○○は騎手未定もしくは回避予定
+　※情報は主に先週までの取材によるもので、変更の可能性がございます。
+...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=352847</guid>
+      <pubDate>Mon, 21 Dec 2026 04:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【先週のJRA抹消馬】昨年のチャンピオンズC覇者ダブルハートボンド、25年日経新春杯覇者ロードデルレイなど</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=352924</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1110953" /&gt;&lt;br /&gt;　12月14日から20日の期間では、昨年のみやこSとチャンピオンズCを連勝したダブルハートボンド(牝5、栗東・大久保龍志厩舎)、25年の日経新春杯を制し、続く大阪杯でも2着に入ったロードデルレイ(牡6、栗東・中内田充正厩舎)、22年のきさらぎ賞覇者マテンロウレオ(牡7、栗東・昆貢厩舎)などがJRAの競走馬登録を抹消されている。
+
+　収得賞金400万円以上の抹消馬一覧は下記の通り。
+
+■12月16日
+アレーティア
+クーデール
+サ...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=352924</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
