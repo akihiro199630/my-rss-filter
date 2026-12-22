@@ -6,17 +6,18 @@
     <description>netkeiba.comは国内最大級の競馬情報サイトです。JRA全レースの出馬表やオッズ・予想、ニュース、コラム、競走馬50万頭以上収録の競馬データベース、地方競馬、POG、予想大会、コミュニティなどがご利用いただけます。</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 22 Dec 2026 01:07:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:15:59 +0000</lastBuildDate>
     <item>
-      <title>【ホープフルS展望】フライトライン産駒ショウナンガレオンがGI制覇へ</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=352851</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1110942" /&gt;&lt;br /&gt;　有馬記念前日に行われる2歳中距離王決定戦、ホープフルS。中山芝2000mというタフな舞台で行われるこのレースは、来年のクラシックを占う重要な一戦だ。過去のデータから好走条件を紐解いていこう。
+      <title>【有馬記念予想】前走大敗馬の扱いに悩む</title>
+      <link>https://news.netkeiba.com/?pid=column_view&amp;cid=60101</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/style/netkeiba.ja/image/writer/column_banner_D01_m.jpg" /&gt;&lt;br /&gt;ロブチェンの巻き返しについて考える
+　ふと思い立って、「有馬記念における前走大敗組は、どのような馬が巻き返して馬券に絡んでいるのか」ということを考えた。
 
-1.前走GII・OP特別組の回収率が優秀
+　過去10年でいうと、前走で馬券に絡めなかった(4着以下)馬は延べ88頭出走している。その中で有馬記念において10番人気以下だった馬は[0-1-0-45]なのでこれらをカットし1〜9番人気だった馬を残すと[3-3-5-31]となる。
 
-　前走クラス別の成績を見ると、GII組が[2-1-0-6]で複勝率33.3％、複勝回収率195％と優秀な成績を収めている。また、オープン特別(OP・L)組も[3-2-3-17]で複勝率32.0％、複勝回収率106...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=352851</guid>
-      <pubDate>Mon, 21 Dec 2026 21:00:00 +0000</pubDate>
+　この中で走っているのが3歳馬で、[2-...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=column_view&amp;cid=60101</guid>
+      <pubDate>Tue, 22 Dec 2026 03:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
