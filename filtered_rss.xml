@@ -6,7 +6,7 @@
     <description>netkeiba.comは国内最大級の競馬情報サイトです。JRA全レースの出馬表やオッズ・予想、ニュース、コラム、競走馬50万頭以上収録の競馬データベース、地方競馬、POG、予想大会、コミュニティなどがご利用いただけます。</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 09:43:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 16:57:06 +0000</lastBuildDate>
     <item>
       <title>有馬記念の見解</title>
       <link>https://news.netkeiba.com/?pid=column_view&amp;cid=60122</link>
@@ -137,6 +137,45 @@
 　データ対象の阪神Cは、すべてGIIに格付けされています。オープン特別以下よりもレベルの高いメンバーが相手になりますし、レースの...</description>
       <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353308</guid>
       <pubDate>Fri, 25 Dec 2026 09:15:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【ホープフルS予想】前走のレース格には要注意!? キャリアの浅さが懸念材料になりそうな人気の一角とは</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=353312</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1112555" /&gt;&lt;br /&gt;　今週の土曜日は、中山競馬場でホープフルステークス(GI・芝2000m)が行われます。
+
+　GIに昇格した17年以降のホープフルSは、ダービー馬を3頭も輩出するなど、ハイレベルなメンバーが集う出世レースとして定着しています。ここ2年のホープフルSの勝ち馬クロワデュノール、ロブチェンもクラシックの主役を担っただけでなく、ダービー馬にまで上り詰めています。
+
+　ハイレベルなメンバーが相手になるホープフルSでは、前走...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353312</guid>
+      <pubDate>Fri, 25 Dec 2026 09:45:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【有馬記念予想】うさぎ跳びで疲れない血統を狙う！</title>
+      <link>https://news.netkeiba.com/?pid=column_view&amp;cid=60128</link>
+      <description>&lt;img alt="血統ビーム" src="https://cdnv2.netkeiba.com/img.news/style/netkeiba.ja/image/column/kametani/261225_kametani01.jpg" style="width: 100%;" /&gt;今週末は有馬記念限定の特別配信！
+血統ビームを駆使した亀谷敬正の予想を、普段は重賞限定のところ有馬記念Dayに限り特別戦まで拡大して公開！
+鋭い着眼点に基づく見解は誰が読んでもタメになります。
+以下よりぜひご覧ください。
+亀谷敬正の予想を見る
+世界最高峰のスプリント血統に注目
+　有馬記念が行われる中山芝2500mはJRA最大の高低差を誇るコース。スタンド前の急坂を2度上ります。
+
+　コーナーを回る回数は6回...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=column_view&amp;cid=60128</guid>
+      <pubDate>Fri, 25 Dec 2026 10:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【有馬記念】偏差値上位に爆穴候補揃った!? GI有馬記念「調子偏差値」速報</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=353409</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1112906" /&gt;&lt;br /&gt;　2026年の競馬もラスト週は2つのGI開催です。
+
+　土曜日に2歳GIホープフルS。日曜日にグランプリ、有馬記念(芝2500m)が中山競馬場でスタートします。できることなら両方とも的中させて年末年始を迎えたいところですね。
+
+　それでは、有馬記念の出走メンバーを確認しておきましょう。
+
+　現時点での状況としては、1番人気になりそうなのは24年ダービー馬・ダノンデサイル(牡5・栗東・安田翔厩舎)。有馬記念は3歳から3年...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353409</guid>
+      <pubDate>Fri, 25 Dec 2026 11:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
