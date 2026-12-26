@@ -6,48 +6,132 @@
     <description>netkeiba.comは国内最大級の競馬情報サイトです。JRA全レースの出馬表やオッズ・予想、ニュース、コラム、競走馬50万頭以上収録の競馬データベース、地方競馬、POG、予想大会、コミュニティなどがご利用いただけます。</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 01:56:39 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:05:10 +0000</lastBuildDate>
     <item>
-      <title>【今日の注目ポイント】ホープフルSと中山大障害＆阪神C</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=353426</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1112993" /&gt;&lt;br /&gt;　12月26日(土)は中山・阪神の2場開催。25日正午現在の馬場状態は、中山が芝重・ダート不良、阪神が芝稍重・ダート重となっている。
+      <title>【メイクデビュー阪神6Rレース後コメント】ネフライトカラー三浦皇成騎手ら</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=353526</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1113340" /&gt;&lt;br /&gt;　阪神6Rのメイクデビュー阪神(ダート1400m)は1番人気ネフライトカラー(三浦皇成騎手)が勝利した。勝ちタイムは1分25秒3(重)。6馬身差の2着に2番人気アイマイミー、さらにクビ差の3着に4番人気タビノキセキが入った。
 
-■ホープフルSで武豊騎手がJRA平地GI完全制覇に挑む
-　中山11Rは芝2000mのホープフルS(GI)。武豊騎手とコンビを組むオンユアマークスは、2走前に京都芝2000mの未勝利戦を1分59秒1で勝ち、前走の東スポ2歳Sでは上がり32秒5の末脚で差し切った。武豊騎手にとってはJRA平地GI完全制覇が懸かる一...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353426</guid>
-      <pubDate>Fri, 25 Dec 2026 21:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【阪神C予想】リピーター多い非根幹距離の定量GII 格が生きる阪神芝1400m</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=353404</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1112873" /&gt;&lt;br /&gt;　2006年に創設された芝1400mのGII格付けの定量戦。非根幹距離で行われるゆえ、いわゆるリピーターの多いレースとしても知られている。舞台となる阪神競馬場内回り1400mコースは2角ポケットからスタートするワンターンコースで、最後の直線は359.1m(Bコース使用時)。京都競馬場で行われた2024年を除く過去10回で3番人気以内馬は[6-6-5-13]と堅調傾向で、上がり最速馬は[3-3-5-2]。定量戦で行われるレースだけに、条件戦を勝ちあ...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353404</guid>
-      <pubDate>Fri, 25 Dec 2026 21:35:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【ホープフルS予想】名馬輩出の2歳GI 立ち回りとスタミナ問われる中山2000m</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=353403</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1112867" /&gt;&lt;br /&gt;　GI競走へと格上げとなって、今回が10回目と歴史の浅いレースだが、過去9回の勝ち馬にはロブチェン、クロワデュノール、レガレイラ、コントレイルやサートゥルナーリアなどが名を連ねる重要な2歳戦。舞台となる中山競馬場芝2000mは、1周1667.1m(Aコース使用時)の内回りコースを使用し、スタンド前の直線入り口からスタートして1周と少々。コーナーを4回まわり、坂越えはスタート直後とゴール前の2回。早熟性に加えてスピード、...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353403</guid>
-      <pubDate>Fri, 25 Dec 2026 21:35:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【中山大障害予想】下半期の最強ジャンパー決定戦 難関の中山4100mで究極のスタミナ競う</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=353402</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1112864" /&gt;&lt;br /&gt;　春に行われる中山グランドジャンプとともにハードル界を代表する定量戦。4100mの距離に高さ1.6m、幅2.05mの「大竹柵」と、同じく高さ1.6m、幅2.4mの「大いけ垣」を含む7つの障害が計11回待ち受けているほか、高低差の異なる3種類のバンケットを6回越えなければならない難コース。障害のセンスはもちろんだが、長い距離を走りぬくスタミナと、そして旺盛な競走意欲が試されるレースだ。オジュウチョウサン、ニシノデイジーなど...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353402</guid>
-      <pubDate>Fri, 25 Dec 2026 21:35:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【有馬記念予想】現在4週連続プラスと絶好調！ Y◎SO.LEAGUEで逆転優勝を狙える位置につける人気予想家に丸乗り</title>
-      <link>https://news.netkeiba.com/?pid=column_view&amp;cid=60116</link>
-      <description>&lt;img alt="この予想家が熱い" src="https://cdnv2.netkeiba.com/img.news/style/netkeiba.ja/image/column/umai/261224atui2.jpg" /&gt;　みなさま、ご機嫌いかがでしょうか？ 毎週予想家を放浪し、丸乗りを続ける運営担当Mでございます。
+　ネフライトカラーは栗東・河嶋宏樹厩舎の2歳牡馬で、父Charlatan、母Jade d'Oro(母の父Medaglia d'Oro)。
 
-　今週は26年の中央競馬ラストウィーク。土曜日は2歳中距離王決定戦・ホープフルSとジャンプ界の頂点を決める中山大障害が行われます。そして、翌日の日曜日には一年の総決算・有馬記念が開催。年末に相応しい豪華なラインナップで今から楽しみで仕方ありませんね！
+レース後のコメント
 
-　そんな中、9月26日から開催されているプロ競馬予想...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=column_view&amp;cid=60116</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+1着　ネフライトカラー(三浦皇成騎手)
+「とてもポテンシャルの高い馬...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353526</guid>
+      <pubDate>Sat, 26 Dec 2026 06:16:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【中山大障害結果】スマイルスルーが堂々逃げ切りV！ 小牧加矢太騎手とともにJ・GI初制覇！</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=353444</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1113496" /&gt;&lt;br /&gt;　26日、中山競馬場で行われた第149回中山大障害(3歳上・JGI・4100m)は、終始先頭でレースを引っ張り、最後の直線でも後続を寄せつけなかった小牧加矢太騎手騎乗の3番人気スマイルスルー(セ6、栗東・斉藤崇史厩舎)が、4番人気コレクテイニア(牡6、美浦・戸田博文厩舎)に3.1/2馬身差をつけ優勝した。勝ちタイムは4分55秒8(稍重)。
+
+　さらに1/2馬身差の3着に2番人気ディナースタ(牡7、栗東・辻野泰之厩舎)が入った。なお、1番...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353444</guid>
+      <pubDate>Sat, 26 Dec 2026 06:18:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【阪神C結果】ダイヤモンドノットが差し切り重賞連勝！ 芝1400mの重賞4勝目！</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=353445</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1113403" /&gt;&lt;br /&gt;　26日、阪神競馬場で行われた第21回阪神カップ(3歳上・GII・芝1400m)は、中団追走から脚を伸ばしてゴール前で差し切った川田将雅騎手騎乗の1番人気ダイヤモンドノット(牡3、栗東・福永祐一厩舎)が、内から一旦は抜け出した5番人気エコロヴァルツ(牡5、栗東・牧浦充徳厩舎)にアタマ差をつけ優勝した。勝ちタイムは1分21秒3(稍重)。
+
+　さらに1馬身差の3着に2番人気カヴァレリッツォ(牡3、栗東・吉岡辰弥厩舎)が入った。なお、...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353445</guid>
+      <pubDate>Sat, 26 Dec 2026 06:23:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【万両賞レース後コメント】ウィエダンド古川吉洋騎手ら</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=353530</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1113349" /&gt;&lt;br /&gt;　阪神8Rの万両賞(2歳1勝クラス・芝1400m)は3番人気ウィエダンド(古川吉洋騎手)が勝利した。勝ちタイムは1分22秒6(稍重)。クビ差の2着に2番人気メイショウセイクウ、さらに半馬身差の3着に4番人気ドミナートルが入った。
+
+　ウィエダンドは栗東・小栗実厩舎の2歳牝馬で、父シルバーステート、母ポロンナルワ(母の父Rahy)。通算成績は3戦2勝。
+
+レース後のコメント
+
+1着　ウィエダンド(古川吉洋騎手)
+「スピードが違いま...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353530</guid>
+      <pubDate>Sat, 26 Dec 2026 06:28:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【ホープフルS結果】スタースポットが無傷3連勝で2歳中距離王！ エフフォーリア産駒のGI初制覇！</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=353446</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1113511" /&gt;&lt;br /&gt;　26日、中山競馬場で行われた第43回ホープフルステークス(2歳・牡牝・GI・芝2000m)は、好位追走から直線での競り合いを制したC.ルメール騎手騎乗の5番人気スタースポット(牡2、美浦・林徹厩舎)が、馬群の間から一旦は突き抜ける勢いを見せた7番人気アゴルディーノ(牡2、美浦・三樹祐輔厩舎)にクビ差をつけ優勝した。勝ちタイムは2分02秒4(稍重)。
+
+　さらに3.1/2馬身差の3着に2番人気オンユアマークス(牡2、栗東・松永幹夫厩...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353446</guid>
+      <pubDate>Sat, 26 Dec 2026 06:50:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【JRA・WIN5】本日のWIN5は的中29票、配当1405万3430円</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=353447</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1113445" /&gt;&lt;br /&gt;　12/26(土)のWIN5対象レースの結果は、以下の通り。
+
+的中馬番 14-9-8-5-11
+払戻金 14,053,430円
+的中票数 29票
+返還金額 6,607,600円
+次回へのキャリーオーバー 0円
+
+発売票数 5,888,213票
+発売金額 588,821,300円
+
+▼1レース目　中山9R ベストウィッシュC
+勝馬：14.ゴールドスター
+人気：8番人気
+残票：122,980票
+
+▼2レース目　阪神10R 摩耶S
+勝馬：9.ジャイアンバローズ
+人気：1番人気
+残票：23,615票
+...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353447</guid>
+      <pubDate>Sat, 26 Dec 2026 06:59:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【ベストウィッシュCレース後コメント】ゴールドスター丸田恭介騎手ら</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=353541</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.www/style/netkeiba.ja/image/netkeiba.png" /&gt;&lt;br /&gt;　中山9Rのベストウィッシュカップ(3歳以上2勝クラス・芝1200m)は8番人気ゴールドスター(丸田恭介騎手)が勝利した。勝ちタイムは1分10秒5(稍重)。半馬身差の2着に7番人気スミッコディスコ、さらにハナ差の3着に2番人気ガラベイヤが入った。
+
+　ゴールドスターは美浦・奥村武厩舎の5歳牡馬で、父キズナ、母ワンスインナムーン(母の父アドマイヤムーン)。通算成績は20戦3勝。
+
+レース後のコメント
+
+1着　ゴールドスター(丸...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353541</guid>
+      <pubDate>Sat, 26 Dec 2026 07:19:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【有馬記念予想】前走の大敗は大きな割引材料!? 実績上位も信頼しづらい人気馬とは</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=353314</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1112564" /&gt;&lt;br /&gt;　今週の日曜日は、中山競馬場で有馬記念(GI・芝2500m)が行われます。
+
+　過去10年の有馬記念は、前走5着以内の馬が[10-6-8-67]と活躍しています。また、21年以外は前走5着以内の馬が2頭以上馬券に絡んでいますし、前走で掲示板以上の成績を残している馬には一定の評価が必要と言えます。
+
+　有馬記念は中央競馬の一年の総決算で、レベルの高いメンバーが集う一戦です。ハイレベルなメンバーが相手になるレースでは、高い能...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353314</guid>
+      <pubDate>Sat, 26 Dec 2026 07:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【佐賀・中島記念】“テイエム軍団”未完の大器テイエムサンレーヴ、JRAオープン馬ミッキークレスト登場！ 佐賀版有馬記念、有力馬紹介</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=353433</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1113025" /&gt;&lt;br /&gt;　衝撃の末脚だった。今年1月5日の京都4Rで4コーナーを最後方で回ったテイエムサンレーヴが直線だけでゴボウ抜き。2勝目を挙げた。半馬身差の2着だったメルカントゥールはのちにユニコーンS2着で、来週の東京大賞典に出走。その実績馬相手に見せた末脚はすさまじかった。その後、骨折のため約9カ月の休養に入り、昇級初戦3着ののち、この秋に佐賀へ移籍してきた。
+
+　JRA時代は後方一気のレースぶりだったが、佐賀ではスピー...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353433</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>矢作芳人調教師が語る競輪の魅力 欧州競馬との意外な共通点と決定的な違い</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=353038</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1112903" /&gt;&lt;br /&gt;　世界一の選手でも、簡単には勝てない。競馬の名伯楽・矢作芳人調教師が魅了された競輪の世界。欧州競馬にも通じる勝負の駆け引きから、KEIRINグランプリの楽しみ方をひも解く。
+
+私が競輪に興味を持ったきっかけは、10代の頃に「世界選手権個人スプリント」で負けなしの活躍をしていた中野浩一さんの存在でした。
+
+　当時は日本のプロスポーツ選手が海外で活躍することは非常に稀でした。高校2年の頃には、取手競輪に参戦...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353038</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
