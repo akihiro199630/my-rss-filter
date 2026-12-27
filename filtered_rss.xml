@@ -6,7 +6,7 @@
     <description>netkeiba.comは国内最大級の競馬情報サイトです。JRA全レースの出馬表やオッズ・予想、ニュース、コラム、競走馬50万頭以上収録の競馬データベース、地方競馬、POG、予想大会、コミュニティなどがご利用いただけます。</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 26 Dec 2026 23:15:29 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 03:39:43 +0000</lastBuildDate>
     <item>
       <title>【有馬記念予想】中央競馬の1年締めくくる大一番 トリッキーな中山芝2500mで結末はいかに</title>
       <link>https://news.netkeiba.com/?pid=news_view&amp;no=353405</link>
@@ -30,6 +30,24 @@
 　...</description>
       <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353421</guid>
       <pubDate>Sat, 26 Dec 2026 22:35:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【阪神4R新馬戦結果】9番人気ディープブラントンがV カリフォルニアクローム産駒</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=353659</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1113973" /&gt;&lt;br /&gt;　27日、阪神競馬場4Rで行われた新馬戦(2歳・ダ1800m・11頭)は、先団の後ろにつけて直線で突き抜けた高倉稜騎手騎乗の9番人気ディープブラントン(牡2、栗東・本田優厩舎)が、7番人気タイセイナヴィール(牡2、栗東・宮地貴稔厩舎)に2馬身差をつけ優勝した。勝ちタイムは1分55秒4(稍重)。
+
+　さらに1/2馬身差の3着に1番人気テーオードーキンス(牡2、栗東・藤岡健一厩舎)が入った。なお、2番人気タイセイシュペール(牡2、栗東・...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353659</guid>
+      <pubDate>Sun, 27 Dec 2026 02:24:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【中山5R新馬戦結果】ホットロッドチャーリー産駒アイオブザタイガーが人気に応えてV</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=353660</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1113925" /&gt;&lt;br /&gt;　27日、中山競馬場5Rで行われた新馬戦(2歳・ダ1800m・15頭)は、好位追走から直線で抜け出した松山弘平騎手騎乗の1番人気アイオブザタイガー(牡2、栗東・矢作芳人厩舎)が、8番人気クローズコール(牡2、美浦・矢嶋大樹厩舎)に2.1/2馬身差をつけ優勝した。勝ちタイムは1分55秒2(重)。
+
+　さらに2.1/2馬身差の3着に12番人気レッツプレイ(セ2、美浦・鈴木慎太郎厩舎)が入った。なお、2番人気マカパシオン(牡2、美浦・中舘英二厩舎...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353660</guid>
+      <pubDate>Sun, 27 Dec 2026 03:07:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
