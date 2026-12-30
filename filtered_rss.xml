@@ -6,83 +6,28 @@
     <description>netkeiba.comは国内最大級の競馬情報サイトです。JRA全レースの出馬表やオッズ・予想、ニュース、コラム、競走馬50万頭以上収録の競馬データベース、地方競馬、POG、予想大会、コミュニティなどがご利用いただけます。</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 19:27:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:02:06 +0000</lastBuildDate>
     <item>
-      <title>【リアライズシリウス×大村泰広助手】「やっぱり動くし、能力ある」──好時計連発の“シリシリ”京都金杯での勝算</title>
-      <link>https://news.netkeiba.com/?pid=column_view&amp;cid=60131</link>
-      <description>&lt;img alt="今週のFace" src="https://cdnv2.netkeiba.com/img.news/style/netkeiba.ja/image/column/face/261229_1.jpg" style="width: 100%;" /&gt;▲復活を期すリアライズシリウス(撮影：下野雄規)
-共同通信杯を制し、皐月賞2着と3歳春のクラシック戦線を沸かせたリアライズシリウス。秋は毎日王冠7着、天皇賞(秋)15着と悔しい結果に終わりましたが、明け4歳の初戦となる京都金杯で約1年ぶりのマイル戦に挑み、反撃の狼煙を上げます。
+      <title>【中山金杯展望】連勝中の牝馬ベストミーエヴァーに注目</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=353847</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1115216" /&gt;&lt;br /&gt;　中央競馬の開幕を告げる名物重賞・中山金杯は、例年ハンデ戦らしい難解なレースとなる。中山芝2000mというトリッキーな舞台設定に加え、明け4歳馬からベテランまで多彩なメンバーが揃うため、馬券的な妙味も大きい。今年も難しいメンバー構成となった。
 
-アイドルホースオーディション優勝でぬいぐるみ化も決まり、「シリシリ」の愛称で親しまれる人気馬。担当するのは、手塚貴久厩舎に約17...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=column_view&amp;cid=60131</guid>
-      <pubDate>Tue, 29 Dec 2026 09:01:00 +0000</pubDate>
+1.前走重賞組よりも3勝・OP組
+
+　前走で重賞を走っていた馬は[5-7-3-86]。上位入線数は多いものの、複勝率は14.9％にとどまる。最も優秀な前走GI組でも19.2％に対して...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353847</guid>
+      <pubDate>Tue, 29 Dec 2026 21:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>【最近の和田竜二先生】福永祐一厩舎で1カ月の濃密研修！ 経営者セミナーで思考一新もスーツが…</title>
-      <link>https://news.netkeiba.com/?pid=column_view&amp;cid=60149</link>
-      <description>&lt;img alt="mahmoud" src="https://cdnv2.netkeiba.com/img.news/style/netkeiba.ja/image/column/mahmoud/261229_1.jpg" style="width: 100%;" /&gt;▲和田調教師が近況を報告！(提供：和田調教師)
-約1カ月間にわたり、同期・福永祐一厩舎でみっちり研修を受けた和田竜二調教師。3年目で40勝を挙げる厩舎のド派手な忘年会に驚きつつ、リーダー気質あふれる福永調教師の仕事ぶりから、自分なりの厩舎運営のヒントを得たといいます。
+      <title>【京都金杯】武豊騎手が史上単独トップの5勝目へ リアライズシリウスと初コンビで挑む</title>
+      <link>https://news.netkeiba.com/?pid=news_view&amp;no=353230</link>
+      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1115113" /&gt;&lt;br /&gt;　武豊騎手がリアライズシリウス(牡3、美浦・手塚貴久厩舎)で、京都金杯(4歳上・GIII・芝1600m)の9年ぶり5勝目を狙う。
 
-さらに東京で3日間の人材教育セミナーにも参加し、プレイヤーから経営者へと大きく思考をアップデート。開業へ向けた準備が着々と進む一方、...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=column_view&amp;cid=60149</guid>
-      <pubDate>Tue, 29 Dec 2026 09:02:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【渋田助手 独占手記】「ヤンコたん、本当にありがとう」──担当助手が綴るフォーエバーヤングとの3年間</title>
-      <link>https://news.netkeiba.com/?pid=column_view&amp;cid=60148</link>
-      <description>&lt;img alt="馬ラエティBOX" src="https://cdnv2.netkeiba.com/img.news/style/netkeiba.ja/image/column/varietybox/261229_1.jpg" style="width: 100%;" /&gt;ラストラン前に、渋田助手に思いを綴っていただきました(撮影：大恵陽子)
- 東京大賞典でラストランを迎えたフォーエバーヤング。ダート競馬の最高峰とも言われるBCクラシック制覇、史上初のサウジC連覇など数々の偉業を達成し、最後は国内の大井競馬場で競走馬生活に終止符を打ちました。
+　武豊騎手はこれまで京都金杯に31回騎乗。10回目の参戦となった02年にダイタクリーヴァで初制覇を果たした。その後も05年にハットトリック、17年にエアスピネル、18年にブラックムーンで勝利。岩田康誠騎手と並んで歴代最多タイの4勝を挙げている。
 
-デビューから3年強、一番近くで寄り添い続けたのは担当の渋田康弘調教助手。海外遠征に行くたび、現地の馬具屋でフォーエバーヤングに...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=column_view&amp;cid=60148</guid>
-      <pubDate>Tue, 29 Dec 2026 09:03:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【東京大賞典レース後コメント】フィンガー戸崎圭太騎手ら</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=353959</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1115717" /&gt;&lt;br /&gt;　29日(火)、大井競馬場で行われたダートグレード競走、第72回東京大賞典(GI　ダート2000m)は、6番人気だった3歳馬フィンガー(JRA)が勝利した。馬体重プラス31キロもものともせず、道中は逃げるイッテラッシャイの2番手を追走し、4コーナーで先頭に立つとそのまま後続を寄せ付けずに押し切った。勝ちタイムは2分3秒3、勝利騎手は戸崎圭太。
-
-　4コーナーから進出した7番人気セラフィックコール(川崎)が1馬身4分の3差の2着、さ...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353959</guid>
-      <pubDate>Tue, 29 Dec 2026 09:12:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【中山金杯予想オッズ】カラマティアノスが予想1番人気</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=353913</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1115753" /&gt;&lt;br /&gt;　1月4日に中山競馬場で行われる、第76回中山金杯(4歳上・GIII・芝2000m)に21頭が登録。競馬ファンの予想などを元にnetkeibaが独自に開発したAIによる予想オッズは29日時点で以下のようになっている。
-
-　連覇のかかるカラマティアノス(牡5、美浦・奥村武厩舎)が単勝3.1倍で1番人気に推されており、天皇賞・秋4着、ジャパンC7着とGI戦線を歩んできたタガノデュード(牡6、栗東・宮徹厩舎)、きさらぎ賞の勝ち馬サトノシャイニン...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353913</guid>
-      <pubDate>Tue, 29 Dec 2026 10:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【京都金杯予想オッズ】アクセスが予想1番人気</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=353914</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1115750" /&gt;&lt;br /&gt;　1月4日に京都競馬場で行われる、第65回京都金杯(4歳上・GIII・芝1600m)に20頭が登録。競馬ファンの予想などを元にnetkeibaが独自に開発したAIによる予想オッズは29日時点で以下のようになっている。
-
-　前走の元町Sを制して3連勝中のアクセス(牡4、栗東・上村洋行厩舎)が単勝3.9倍で1番人気に推されており、皐月賞2着の実績馬リアライズシリウス(牡4、美浦・手塚貴久厩舎)、前走のカシオペアSを制したディールメーカー(牡4...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353914</guid>
-      <pubDate>Tue, 29 Dec 2026 10:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【2026年GIプレイバック(下半期)】オンブズマンの有終V、クロワデュノールの復活劇など</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=353758</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1115098" /&gt;&lt;br /&gt;　2026年も幾多の名勝負が繰り広げられたJRA・GI。ここでは秋GIの開幕を告げたスプリンターズSから、最終日を飾った有馬記念までを振り返る。
-
-■9月27日 スプリンターズS
-優勝馬：ピューロマジック(牝5、栗東・安田翔伍厩舎)
-　中山競馬場で行われた第60回スプリンターズステークス(3歳上・GI・芝1200m)は、ハナに立って直線でも最後まで粘り切った岩田望来騎手騎乗の9番人気ピューロマジック(牝5、栗東・安田翔伍厩舎)が、...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353758</guid>
-      <pubDate>Tue, 29 Dec 2026 10:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【帯広・ヤングチャンピオンシップ結果】ロイヤルウンカイが重賞初制覇</title>
-      <link>https://news.netkeiba.com/?pid=news_view&amp;no=353965</link>
-      <description>&lt;img src="https://cdnv2.netkeiba.com/img.news/?pid=news_img&amp;amp;id=1115762" /&gt;&lt;br /&gt;　29日、帯広競馬場で行われた第28回ヤングチャンピオンシップ(2歳・重賞・直200m・1着賞金300万円)は、渡来心路騎手騎乗の9番人気ロイヤルウンカイ(牡2、ばんえい・松井浩文厩舎、積載重量590kg)が、1番人気クリスタルザイオン(牡2、ばんえい・西弘美厩舎、積載重量600kg)に1.0秒差をつけ優勝した。勝ちタイムは1分29秒1(馬場水分2.9%)。
-
-　さらに0.1秒差の3着に6番人気イワキボナール(牡2、ばんえい・西邑春夫厩舎、積載重...</description>
-      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353965</guid>
-      <pubDate>Tue, 29 Dec 2026 10:56:00 +0000</pubDate>
+　27年のパートナーは初騎乗となるリアライズシリ...</description>
+      <guid isPermaLink="false">https://news.netkeiba.com/?pid=news_view&amp;no=353230</guid>
+      <pubDate>Tue, 29 Dec 2026 23:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
